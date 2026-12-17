@@ -71,4 +71,4 @@ This project was created for educational and hands-on learning purposes. It is n
 
 The following diagram illustrates the Azure infrastructure, network configuration, security controls, and Windows Server VM connectivity.
 
-[View Azure Architecture Diagram](Architecture/Azure-Architecture-Diagram.md)
+([View Azure Architecture Diagram](Azure-Architecture-Diagram.md))
