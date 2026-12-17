@@ -1,0 +1,42 @@
+# Azure Windows VM Deployment & Administration
+
+## 1. Project Overview
+This project demonstrates the deployment and basic administration of a Windows Server virtual machine using Microsoft Azure.
+
+## 2. Azure Environment
+- Cloud Platform: Microsoft Azure
+- Subscription: Azure Free Account
+- Region: Central India
+- Resource Group: rg-smallbusiness-az900
+
+## 3. Network Configuration
+- Virtual Network: vnet-smallbusiness
+- Address Space: 10.0.0.0/16
+- Subnet: subnet-workload
+- Subnet Range: 10.0.1.0/24
+- Network Security Group: nsg-windows-vm
+- VM Private IP: 10.0.1.4
+
+## 4. Virtual Machine
+- VM Name: vm-smallbusiness01
+- Operating System: Windows Server 2025 Datacenter Azure Edition
+- VM Size: Standard D2ls_v5
+
+## 5. Security Configuration
+- Configured Network Security Group rules.
+- Restricted Remote Desktop Protocol (RDP) access.
+- Used TCP port 3389 for RDP connectivity.
+- Tested Windows Firewall and Remote Desktop Services.
+
+## 6. Administration & Troubleshooting
+- Connected to the Windows Server VM using RDP.
+- Used Server Manager and Services.
+- Checked Remote Desktop Services status.
+- Used PowerShell for service and connectivity checks.
+- Troubleshot RDP connectivity issues.
+
+## 7. Project Status
+The practical lab was completed and the virtual machine was deallocated after testing.
+
+## 8. Skills Demonstrated
+Azure Virtual Machines, Virtual Networking, NSG, Windows Server Administration, RDP, PowerShell and Basic Troubleshooting.
