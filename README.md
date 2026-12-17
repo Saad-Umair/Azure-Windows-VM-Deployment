@@ -67,8 +67,32 @@ Completed as a self-learning Azure lab. The virtual machine is currently dealloc
 
 ## Disclaimer
 This project was created for educational and hands-on learning purposes. It is not a production deployment.
-## Architecture Diagram
 
+## Architecture Diagram
 The following diagram illustrates the Azure infrastructure, network configuration, security controls, and Windows Server VM connectivity.
 
 ([View Azure Architecture Diagram](Azure-Architecture-Diagram.md))
+
+## Practical Implementation Evidence
+The following screenshots demonstrate the hands-on Azure lab implementation.
+
+### Azure Infrastructure
+- Resource Group
+- Virtual Network (VNet)
+- Network Security Group (NSG)
+- Subnet Configuration
+- NSG Subnet Association
+
+### Virtual Machine Deployment
+- VM Creation
+- VM Deployment
+- VM Overview
+- Network Configuration
+
+### Connectivity & Windows Server Administration
+- RDP Connection
+- Successful RDP Login
+- Server Manager Dashboard
+- Windows Server Version
+
+All 15 screenshots are available in the repository for reference.
