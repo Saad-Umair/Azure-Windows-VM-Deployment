@@ -67,3 +67,8 @@ Completed as a self-learning Azure lab. The virtual machine is currently dealloc
 
 ## Disclaimer
 This project was created for educational and hands-on learning purposes. It is not a production deployment.
+## Architecture Diagram
+
+The following diagram illustrates the Azure infrastructure, network configuration, security controls, and Windows Server VM connectivity.
+
+[View Azure Architecture Diagram](Architecture/Azure-Architecture-Diagram.md)
